@@ -1,9 +1,9 @@
-*.py
+# *.py
 
-TESTS_README
+# TESTS_README
 
-avlset
+# avlset
 
-tests/
+# tests/
 
-*.o
+# *.o
